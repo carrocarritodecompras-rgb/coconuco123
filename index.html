@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Tienda 1 </title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+	<div class="encabezado">
+				<img src="logo6.jpg">
+	</div>	 
+	
+<div class="menu"> 
+
+		   <ul>   
+			<li> <a href="index.html"> Inicio </a> </li>      
+			<li> <a href="pag3.html"> Uniformes  </a> </li>
+			<li> <a href="balones.html"> Balones </a> </li>
+			<li> <a href="arbitros.html"> Arbitros	</a> </li>
+            <li> <a href="pag2.html"> Guayos	</a> </li>     
+            </ul>
+      
+	 </div> 
+
+		    
+	
+	<div class="h1">
+	<h2> TIENDA DE FUTBOL </h3>
+	</div>
+	
+	
+	<div class="contenedor-flex">
+	
+		<div class="producto">
+			<img src="guayos.jpg">
+			<h2>Guayos</h2>
+			<p> Precio:250000</p>
+			<button onclick="agregar('guayos',250000)">
+					agregar Al Carrito
+			</button>
+		</div>
+		
+		<div class="producto">
+		<img src="camisas.jpg" >
+			<h2> uniformes </h2>
+			<p>Precio: 60.000  </p>
+			<button onclick="agregar('camisas',60000)">
+					agregar Al Carrito
+			</button>
+		</div>
+			
+		<div class="producto"> 
+		<img src="antideslizantes.jpg">
+			<h2> MEDIAS </h2>
+			<p>Precio: 30.000 </p>
+			<button onclick="agregar('medias',30000)">
+					agregar Al Carrito
+			</button>
+		</div>
+					
+	</div>		
+	
+	<div class="carrito">
+		<h2> Mi Carrito De Compras </h2>
+			<ul id="lista-carrito"></ul>
+			
+			<h3>Total: $<span id="total">0</span></h3>
+			
+			<button onclick="vaciarCarrito()">
+					vaciar carrito
+			</button>
+			
+	</div>		
+
+		<script src="script.js"></script>
+	<div class="pie">
+    <h2>EL FÚTBOL SE VIVE CON PASIÓN ⚽</h2>
+    <p>Tu tienda deportiva de confianza</p>
+    <p>© 2026 Tienda de fútbol</p>
+</div>
+	
+	
+</body>
+</html>
